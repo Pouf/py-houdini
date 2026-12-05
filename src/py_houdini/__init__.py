@@ -10,7 +10,7 @@ from .scene import Node, Scene
 try:
     import importlib.metadata as importlib_metadata
 except ImportError:
-    import importlib_metadata  # type: ignore[import,no-redef]  # Python 3.7
+    import importlib_metadata  # ty: ignore[import-not-found]  # Python 3.7
 
 try:
     __version__ = importlib_metadata.version("py-houdini")
